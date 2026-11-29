@@ -38,7 +38,13 @@ crew-0.1.4-rc25.sh      0.1.4-rc25   4c87e7db77986319aacfdd72af5311cbfc6c8217e13
 # dev-server-1 a hired member left disarmed could not be armed (heavy-duty/crew#912).
 crew-0.1.4-rc26.sh      0.1.4-rc26   6c7caf845b49d247e114c2336ee745250a8901228e6e87cb4c8494246569e698
 # 0.1.4-rc27: rc26 plus heavy-duty/crew#913 (crew hire arms a hired box left
-# disarmed, and the floor offers Hire for it; host-side, the engine is rc21's)
-# — the candidate crew's seven-day run is held on (heavy-duty/crew#753 G4, G6).
-# 0.1.4 final, promoted from it by stamps only, is added when it is published.
+# disarmed, and the floor offers Hire for it; host-side, the engine is rc21's).
+# Its rounds read floor-provision green; builder and resume red on a failed
+# GitHub read the drill gave no next tick (heavy-duty/crew#917).
 crew-0.1.4-rc27.sh      0.1.4-rc27   95c1679721800d088981c35a64abbe6caab0f58666924fd5b5a6d3e3caf9f344
+# 0.1.4-rc28: rc27 plus heavy-duty/crew#916 (a member's model, set on the roster
+# or the floor; claude defaults to opus — an engine change), #918 and #919 (the
+# drill and a floor test) — the candidate crew's seven-day run is held on
+# (heavy-duty/crew#753 G4, G6). 0.1.4 final, promoted from it by stamps only,
+# is added when it is published.
+crew-0.1.4-rc28.sh      0.1.4-rc28   6ae4c520c182863005dc3df467171c2a760338441414815f8aa7be52257edd17
