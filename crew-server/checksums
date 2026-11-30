@@ -44,7 +44,11 @@ crew-0.1.4-rc26.sh      0.1.4-rc26   6c7caf845b49d247e114c2336ee745250a8901228e6
 crew-0.1.4-rc27.sh      0.1.4-rc27   95c1679721800d088981c35a64abbe6caab0f58666924fd5b5a6d3e3caf9f344
 # 0.1.4-rc28: rc27 plus heavy-duty/crew#916 (a member's model, set on the roster
 # or the floor; claude defaults to opus — an engine change), #918 and #919 (the
-# drill and a floor test) — the candidate crew's seven-day run is held on
-# (heavy-duty/crew#753 G4, G6). 0.1.4 final, promoted from it by stamps only,
-# is added when it is published.
+# drill and a floor test). Its round read green, 20 of 20, on haiku.
 crew-0.1.4-rc28.sh      0.1.4-rc28   6ae4c520c182863005dc3df467171c2a760338441414815f8aa7be52257edd17
+# 0.1.4-rc29: rc28 plus heavy-duty/crew#924 (a member's box size: crew resize,
+# crew host; the floor's logins one per person: crew operator), #925 and #926
+# (CI, the drill) — host side only, the engine is rc28's. The candidate crew's
+# seven-day run is held on (heavy-duty/crew#753 G4, G6). 0.1.4 final, promoted
+# from it by stamps only, is added when it is published.
+crew-0.1.4-rc29.sh      0.1.4-rc29   0307a679efa3a1a2601a70fd1b6c64f488e543fe91330206ab1c42e87f82a37d
